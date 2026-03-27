@@ -1,0 +1,11 @@
+
+config FS_RAMFS
+	bool "RAMFS file system"
+	default y
+	depends on !DISABLE_MOUNTPOINT
+	---help---
+		Enable RAMFS filesystem support
+
+if FS_RAMFS
+
+endif

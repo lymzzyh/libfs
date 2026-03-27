@@ -1,0 +1,7 @@
+config FS_LWEXT4
+	bool "LWEXT4 File System"
+	default n
+	depends on !DISABLE_MOUNTPOINT
+	---help---
+		Build the lwext4 file system. https://github.com/gkostka/lwext4.
+

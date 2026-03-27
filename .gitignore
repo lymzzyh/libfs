@@ -1,0 +1,4 @@
+*.o
+build
+.vscode
+__pycache__
